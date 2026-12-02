@@ -8,8 +8,11 @@ Example test automation project in **C# / .NET 10**: web UI tests with
 New BDD tests are designed with an AI-assisted workflow in **Claude Code** and the
 **Playwright MCP** server, with a human review at every step.
 
-Sister project: [python-test-automation-portfolio](https://github.com/bornatow2020/python-test-automation-portfolio)
-has the same tests and the same workflow in Python (pytest, pytest-bdd, requests).
+Sister projects with the same tests and the same workflow:
+[python-test-automation-portfolio](https://github.com/bornatow2020/python-test-automation-portfolio)
+(pytest, pytest-bdd, requests) and
+[typescript-test-automation-portfolio](https://github.com/bornatow2020/typescript-test-automation-portfolio)
+(Playwright Test, playwright-bdd, Playwright API testing).
 
 The tests run against public demo applications built for practising test automation:
 
